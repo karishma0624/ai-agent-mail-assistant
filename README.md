@@ -19,7 +19,7 @@ The demo video shows the assistant handling six core natural-language workflows 
 
 ### Live Deployment & Demo Links
 - **Web App (Frontend)**: [https://nebula-mail-web-agent.vercel.app](https://nebula-mail-web-agent.vercel.app)
-- **Agent API (Backend)**: [https://nebula-mail-vudv.onrender.com](https://nebula-mail-vudv.onrender.com) (Health status: [https://nebula-mail-vudv.onrender.com/health](https://nebula-mail-vudv.onrender.com/health))
+
 
 > To try the live deployment yourself, message me your Gmail address and I'll add you as a test user (Google requires this for apps that aren't yet publicly verified). Otherwise, the demo video below shows the full live workflow.
 
